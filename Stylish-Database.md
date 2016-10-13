@@ -1,5 +1,5 @@
 #Stylish Database Diagram
-![Stylish Database Diagram](https://i.imgur.com/GFSXlQ6.png)
+![Stylish Database Diagram](https://i.imgur.com/rmWTAJO.png)
 
 In this diagram we can see how Stylish structures it self. It's very simple so not much work has to be done.
 
